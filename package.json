@@ -1,0 +1,37 @@
+{
+  "name": "playwright-sdet-portfolio",
+  "version": "1.0.0",
+  "description": "Production-style Playwright test automation framework — API, UI, Mobile & Cross-browser testing with CI/CD integration",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:ui": "playwright test tests/ui",
+    "test:mobile": "playwright test --project='Mobile Chrome' --project='Mobile Safari'",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:all-browsers": "playwright test --project=chromium --project=firefox --project=webkit",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "test-automation",
+    "sdet",
+    "api-testing",
+    "cross-browser",
+    "ci-cd",
+    "page-object-model"
+  ],
+  "author": "Pritam Dharme",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3",
+    "dotenv": "^16.0.0",
+    "typescript": "^5.0.0"
+  }
+}
